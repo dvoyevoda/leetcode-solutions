@@ -38,3 +38,51 @@ There is no root-to-leaf path with sum = 5.
 	<li><code>-1000 &lt;= Node.val &lt;= 1000</code></li>
 	<li><code>-1000 &lt;= targetSum &lt;= 1000</code></li>
 </ul>
+
+---
+
+<!-- leetgit:generated -->
+<!-- leetgit:state eyJzbHVnIjoicGF0aC1zdW0iLCJwcm9ibGVtIjp7InRpdGxlIjoiUGF0aCBTdW0iLCJmcm9udGVuZElkIjoiMTEyIiwiZGlmZmljdWx0eSI6IkVhc3kiLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjA1NDUwMDE5IiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTEtMjlUMDI6MDg6MDAuMzU0WiIsInN0YXRzIjp7InJ1bnRpbWUiOiIyIG1zIiwibWVtb3J5IjoiMjAgTUIiLCJydW50aW1lUGVyY2VudGlsZSI6MjYuNDYsIm1lbW9yeVBlcmNlbnRpbGUiOjY1LjkzLCJ0b3RhbFRlc3RzIjoxMTgsInRlc3RzUGFzc2VkIjoxMTh9fV19 -->
+
+# 112. Path Sum
+
+![Easy difficulty](https://img.shields.io/badge/Difficulty-Easy-137B59?labelColor=35383D)
+
+[View on LeetCode](https://leetcode.com/problems/path-sum/)
+
+## Submission results
+
+| Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
+| --- | --- | ---: | ---: | ---: | --- |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/path-sum/submissions/2205450019/) | 2 ms (beats 26.46%) | 20 MB (beats 65.93%) | 118/118 | 2026-11-29 |
+
+## Solution · Python 3
+
+[View source](python3.py)
+
+<!-- leetgit:preview -->
+```python
+# Definition for a binary tree node.
+# class TreeNode:
+#     def __init__(self, val=0, left=None, right=None):
+#         self.val = val
+#         self.left = left
+#         self.right = right
+class Solution:
+    def hasPathSum(self, root: TreeNode | None, targetSum: int) -> bool:
+        def dfs(node, curr):
+            if not node:
+                return False
+
+            if (node.left == None and node.right == None):
+                return (curr + node.val) == targetSum
+
+            curr += node.val
+            left = dfs(node.left, curr)
+            right = dfs(node.right, curr)
+            return left or right
+        return dfs(root, 0)
+```
+<!-- /leetgit:preview -->
+
+<!-- /leetgit:generated -->
