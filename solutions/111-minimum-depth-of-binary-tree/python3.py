@@ -17,7 +17,5 @@ class Solution:
             right = dfs(root.right, count)
             if left and right:
                 return min(left, right)
-            if left:
-                return left
-            return right
+            return left or right
         return dfs(root, 1)

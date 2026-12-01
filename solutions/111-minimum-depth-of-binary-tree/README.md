@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoibWluaW11bS1kZXB0aC1vZi1iaW5hcnktdHJlZSIsInByb2JsZW0iOnsidGl0bGUiOiJNaW5pbXVtIERlcHRoIG9mIEJpbmFyeSBUcmVlIiwiZnJvbnRlbmRJZCI6IjExMSIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIwNjkwMTAxNSIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTAxVDA1OjA5OjQyLjE0OVoiLCJzdGF0cyI6eyJydW50aW1lIjoiOTQgbXMiLCJtZW1vcnkiOiI0NC41IE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjYuMjIsIm1lbW9yeVBlcmNlbnRpbGUiOjY4LjkxLCJ0b3RhbFRlc3RzIjo1MywidGVzdHNQYXNzZWQiOjUzfX1dfQ== -->
+<!-- leetgit:state eyJzbHVnIjoibWluaW11bS1kZXB0aC1vZi1iaW5hcnktdHJlZSIsInByb2JsZW0iOnsidGl0bGUiOiJNaW5pbXVtIERlcHRoIG9mIEJpbmFyeSBUcmVlIiwiZnJvbnRlbmRJZCI6IjExMSIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIwNjkwMTUyOCIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTAxVDA1OjEwOjMxLjE3MVoiLCJzdGF0cyI6eyJydW50aW1lIjoiOTQgbXMiLCJtZW1vcnkiOiI0NC41IE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjYuMjIsIm1lbW9yeVBlcmNlbnRpbGUiOjY0Ljc5LCJ0b3RhbFRlc3RzIjo1MywidGVzdHNQYXNzZWQiOjUzfX1dfQ== -->
 
 # 111. Minimum Depth of Binary Tree
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/minimum-depth-of-binary-tree/submissions/2206901015/) | 94 ms (beats 6.22%) | 44.5 MB (beats 68.91%) | 53/53 | 2026-12-01 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/minimum-depth-of-binary-tree/submissions/2206901528/) | 94 ms (beats 6.22%) | 44.5 MB (beats 64.79%) | 53/53 | 2026-12-01 |
 
 ## Solution · Python 3
 
@@ -38,9 +38,7 @@ class Solution:
             right = dfs(root.right, count)
             if left and right:
                 return min(left, right)
-            if left:
-                return left
-            return right
+            return left or right
         return dfs(root, 1)
 ```
 <!-- /leetgit:preview -->
