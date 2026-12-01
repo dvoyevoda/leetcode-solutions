@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoibG93ZXN0LWNvbW1vbi1hbmNlc3Rvci1vZi1hLWJpbmFyeS1zZWFyY2gtdHJlZSIsInByb2JsZW0iOnsidGl0bGUiOiJMb3dlc3QgQ29tbW9uIEFuY2VzdG9yIG9mIGEgQmluYXJ5IFNlYXJjaCBUcmVlIiwiZnJvbnRlbmRJZCI6IjIzNSIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjA2ODc2MzA3IiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMDFUMDQ6Mjk6NTEuNDM4WiIsInN0YXRzIjp7InJ1bnRpbWUiOiI2NSBtcyIsIm1lbW9yeSI6IjIyLjggTUIiLCJydW50aW1lUGVyY2VudGlsZSI6NjkuMzYsIm1lbW9yeVBlcmNlbnRpbGUiOjM5LjIsInRvdGFsVGVzdHMiOjMxLCJ0ZXN0c1Bhc3NlZCI6MzF9fV19 -->
+<!-- leetgit:state eyJzbHVnIjoibG93ZXN0LWNvbW1vbi1hbmNlc3Rvci1vZi1hLWJpbmFyeS1zZWFyY2gtdHJlZSIsInByb2JsZW0iOnsidGl0bGUiOiJMb3dlc3QgQ29tbW9uIEFuY2VzdG9yIG9mIGEgQmluYXJ5IFNlYXJjaCBUcmVlIiwiZnJvbnRlbmRJZCI6IjIzNSIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjA2ODc5MDA2IiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMDFUMDQ6MzQ6MzcuNDYzWiIsInN0YXRzIjp7InJ1bnRpbWUiOiI2NiBtcyIsIm1lbW9yeSI6IjIxLjggTUIiLCJydW50aW1lUGVyY2VudGlsZSI6NjEuNzUsIm1lbW9yeVBlcmNlbnRpbGUiOjg1LjExLCJ0b3RhbFRlc3RzIjozMSwidGVzdHNQYXNzZWQiOjMxfX1dfQ== -->
 
 # 235. Lowest Common Ancestor of a Binary Search Tree
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/submissions/2206876307/) | 65 ms (beats 69.36%) | 22.8 MB (beats 39.2%) | 31/31 | 2026-12-01 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/submissions/2206879006/) | 66 ms (beats 61.75%) | 21.8 MB (beats 85.11%) | 31/31 | 2026-12-01 |
 
 ## Solution · Python 3
 
@@ -30,13 +30,11 @@ class Solution:
     def lowestCommonAncestor(self, root: 'TreeNode', p: 'TreeNode', q: 'TreeNode') -> 'TreeNode':
         if not root:
             return None
-        if (p.val <= root.val and q.val >= root.val) or (p.val >= root.val and q.val <= root.val):
-            return root
-        
-        left = self.lowestCommonAncestor(root.left, p, q)
-        right = self.lowestCommonAncestor(root.right, p ,q)
-
-        return left or right
+        if (p.val < root.val and q.val < root.val):
+            return self.lowestCommonAncestor(root.left, p, q)
+        if (p.val > root.val and q.val > root.val):
+            return self.lowestCommonAncestor(root.right, p , q)
+        return root
 ```
 <!-- /leetgit:preview -->
 
