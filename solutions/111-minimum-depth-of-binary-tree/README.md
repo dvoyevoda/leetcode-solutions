@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoibWluaW11bS1kZXB0aC1vZi1iaW5hcnktdHJlZSIsInByb2JsZW0iOnsidGl0bGUiOiJNaW5pbXVtIERlcHRoIG9mIEJpbmFyeSBUcmVlIiwiZnJvbnRlbmRJZCI6IjExMSIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIwNjkwMTUyOCIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTAxVDA1OjEwOjMxLjE3MVoiLCJzdGF0cyI6eyJydW50aW1lIjoiOTQgbXMiLCJtZW1vcnkiOiI0NC41IE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjYuMjIsIm1lbW9yeVBlcmNlbnRpbGUiOjY0Ljc5LCJ0b3RhbFRlc3RzIjo1MywidGVzdHNQYXNzZWQiOjUzfX1dfQ== -->
+<!-- leetgit:state eyJzbHVnIjoibWluaW11bS1kZXB0aC1vZi1iaW5hcnktdHJlZSIsInByb2JsZW0iOnsidGl0bGUiOiJNaW5pbXVtIERlcHRoIG9mIEJpbmFyeSBUcmVlIiwiZnJvbnRlbmRJZCI6IjExMSIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIxMTEyMTE1OCIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTA3VDAyOjE4OjEzLjM1NFoiLCJzdGF0cyI6eyJydW50aW1lIjoiODEgbXMiLCJtZW1vcnkiOiI0NC42IE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjE1LjUxLCJtZW1vcnlQZXJjZW50aWxlIjo2NC4wMywidG90YWxUZXN0cyI6NTMsInRlc3RzUGFzc2VkIjo1M319XX0= -->
 
 # 111. Minimum Depth of Binary Tree
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/minimum-depth-of-binary-tree/submissions/2206901528/) | 94 ms (beats 6.22%) | 44.5 MB (beats 64.79%) | 53/53 | 2026-12-01 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/minimum-depth-of-binary-tree/submissions/2211121158/) | 81 ms (beats 15.51%) | 44.6 MB (beats 64.03%) | 53/53 | 2026-12-07 |
 
 ## Solution · Python 3
 
