@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoiZmluZC1sYXJnZXN0LXZhbHVlLWluLWVhY2gtdHJlZS1yb3ciLCJwcm9ibGVtIjp7InRpdGxlIjoiRmluZCBMYXJnZXN0IFZhbHVlIGluIEVhY2ggVHJlZSBSb3ciLCJmcm9udGVuZElkIjoiNTE1IiwiZGlmZmljdWx0eSI6Ik1lZGl1bSIsInRvcGljcyI6W119LCJyb3dzIjpbeyJpZCI6IjIyMTI2OTIwOTUiLCJsYW5ndWFnZSI6InB5dGhvbjMiLCJhY2NlcHRlZEF0IjoiMjAyNi0xMi0wOFQyMTozNTozNi4wMDdaIiwic3RhdHMiOnsicnVudGltZSI6IjEgbXMiLCJtZW1vcnkiOiIyMS4xIE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjc5LjA4LCJtZW1vcnlQZXJjZW50aWxlIjo2LjQ4LCJ0b3RhbFRlc3RzIjo3OCwidGVzdHNQYXNzZWQiOjc4fX1dfQ== -->
+<!-- leetgit:state eyJzbHVnIjoiZmluZC1sYXJnZXN0LXZhbHVlLWluLWVhY2gtdHJlZS1yb3ciLCJwcm9ibGVtIjp7InRpdGxlIjoiRmluZCBMYXJnZXN0IFZhbHVlIGluIEVhY2ggVHJlZSBSb3ciLCJmcm9udGVuZElkIjoiNTE1IiwiZGlmZmljdWx0eSI6Ik1lZGl1bSIsInRvcGljcyI6W119LCJyb3dzIjpbeyJpZCI6IjIyMTI2OTI0MzMiLCJsYW5ndWFnZSI6InB5dGhvbjMiLCJhY2NlcHRlZEF0IjoiMjAyNi0xMi0wOFQyMTozNzowNy43MzBaIiwic3RhdHMiOnsicnVudGltZSI6IjAgbXMiLCJtZW1vcnkiOiIyMC44IE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjEwMCwibWVtb3J5UGVyY2VudGlsZSI6OTUuMDcsInRvdGFsVGVzdHMiOjc4LCJ0ZXN0c1Bhc3NlZCI6Nzh9fV19 -->
 
 # 515. Find Largest Value in Each Tree Row
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/find-largest-value-in-each-tree-row/submissions/2212692095/) | 1 ms (beats 79.08%) | 21.1 MB (beats 6.48%) | 78/78 | 2026-12-08 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/find-largest-value-in-each-tree-row/submissions/2212692433/) | 0 ms (beats 100%) | 20.8 MB (beats 95.07%) | 78/78 | 2026-12-08 |
 
 ## Solution · Python 3
 
@@ -39,12 +39,11 @@ class Solution:
             for _ in range(nodes_in_level):
                 node = queue.popleft()
 
-                if node:
-                    largest_val = max(largest_val, node.val)
-                    if node.left:
-                        queue.append(node.left)
-                    if node.right:
-                        queue.append(node.right)
+                largest_val = max(largest_val, node.val)
+                if node.left:
+                    queue.append(node.left)
+                if node.right:
+                    queue.append(node.right)
             ans.append(largest_val)
 
         return ans

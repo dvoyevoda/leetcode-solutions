@@ -18,12 +18,11 @@ class Solution:
             for _ in range(nodes_in_level):
                 node = queue.popleft()
 
-                if node:
-                    largest_val = max(largest_val, node.val)
-                    if node.left:
-                        queue.append(node.left)
-                    if node.right:
-                        queue.append(node.right)
+                largest_val = max(largest_val, node.val)
+                if node.left:
+                    queue.append(node.left)
+                if node.right:
+                    queue.append(node.right)
             ans.append(largest_val)
 
         return ans
