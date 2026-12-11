@@ -18,12 +18,11 @@ class Solution:
             len_level = len(queue)
             level_values = []
 
+            for node in queue:
+                level_values.append(node.val)
+
             if level % 2 == 0:
-                for node in reversed(queue):
-                    level_values.append(node.val)
-            else:
-                for node in queue:
-                    level_values.append(node.val)
+                level_values.reverse()
 
             for _ in range(len_level):
 
