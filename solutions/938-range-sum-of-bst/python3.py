@@ -10,12 +10,16 @@ class Solution:
             if not root:
                 return 0
 
+            total = 0
+
             if root.val >= low and root.val <= high:
-                return root.val + dfs(root.left) + dfs(root.right)
+                total += root.val
             
-            if root.val < low:
-                return dfs(root.right)
-           
-            return dfs(root.left)
+            if root.val < high:
+                total += dfs(root.right)
+            if root.val > low:
+                total += dfs(root.left)
+
+            return total
         
         return dfs(root)
