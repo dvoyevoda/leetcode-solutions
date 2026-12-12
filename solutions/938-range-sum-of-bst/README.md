@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoicmFuZ2Utc3VtLW9mLWJzdCIsInByb2JsZW0iOnsidGl0bGUiOiJSYW5nZSBTdW0gb2YgQlNUIiwiZnJvbnRlbmRJZCI6IjkzOCIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIxNTA1MjI2OSIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTExVDIzOjU4OjAwLjIwNFoiLCJzdGF0cyI6eyJydW50aW1lIjoiMTkgbXMiLCJtZW1vcnkiOiIyNi4xIE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjIzLjUxLCJtZW1vcnlQZXJjZW50aWxlIjo4NS4wMSwidG90YWxUZXN0cyI6NDEsInRlc3RzUGFzc2VkIjo0MX19XX0= -->
+<!-- leetgit:state eyJzbHVnIjoicmFuZ2Utc3VtLW9mLWJzdCIsInByb2JsZW0iOnsidGl0bGUiOiJSYW5nZSBTdW0gb2YgQlNUIiwiZnJvbnRlbmRJZCI6IjkzOCIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIxNTA1MjY0NiIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTEyVDAwOjAwOjI1LjA1NVoiLCJzdGF0cyI6eyJydW50aW1lIjoiMiBtcyIsIm1lbW9yeSI6IjI2LjEgTUIiLCJydW50aW1lUGVyY2VudGlsZSI6NzIuMzksIm1lbW9yeVBlcmNlbnRpbGUiOjY2LjI3LCJ0b3RhbFRlc3RzIjo0MSwidGVzdHNQYXNzZWQiOjQxfX1dfQ== -->
 
 # 938. Range Sum of BST
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/range-sum-of-bst/submissions/2215052269/) | 19 ms (beats 23.51%) | 26.1 MB (beats 85.01%) | 41/41 | 2026-12-11 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/range-sum-of-bst/submissions/2215052646/) | 2 ms (beats 72.39%) | 26.1 MB (beats 66.27%) | 41/41 | 2026-12-12 |
 
 ## Solution · Python 3
 
@@ -34,7 +34,10 @@ class Solution:
             if root.val >= low and root.val <= high:
                 return root.val + dfs(root.left) + dfs(root.right)
             
-            return dfs(root.left) + dfs(root.right)
+            if root.val < low:
+                return dfs(root.right)
+           
+            return dfs(root.left)
         
         return dfs(root)
 ```

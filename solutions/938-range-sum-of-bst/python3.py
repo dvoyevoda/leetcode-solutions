@@ -13,6 +13,9 @@ class Solution:
             if root.val >= low and root.val <= high:
                 return root.val + dfs(root.left) + dfs(root.right)
             
-            return dfs(root.left) + dfs(root.right)
+            if root.val < low:
+                return dfs(root.right)
+           
+            return dfs(root.left)
         
         return dfs(root)
