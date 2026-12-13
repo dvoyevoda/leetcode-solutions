@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoibWluaW11bS1hYnNvbHV0ZS1kaWZmZXJlbmNlLWluLWJzdCIsInByb2JsZW0iOnsidGl0bGUiOiJNaW5pbXVtIEFic29sdXRlIERpZmZlcmVuY2UgaW4gQlNUIiwiZnJvbnRlbmRJZCI6IjUzMCIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIxNTA1NTk2MiIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTEyVDAwOjIwOjM3LjU5MFoiLCJzdGF0cyI6eyJydW50aW1lIjoiNSBtcyIsIm1lbW9yeSI6IjIwLjkgTUIiLCJydW50aW1lUGVyY2VudGlsZSI6MTguNjgsIm1lbW9yeVBlcmNlbnRpbGUiOjE1LjgxLCJ0b3RhbFRlc3RzIjoxOTAsInRlc3RzUGFzc2VkIjoxOTB9fV19 -->
+<!-- leetgit:state eyJzbHVnIjoibWluaW11bS1hYnNvbHV0ZS1kaWZmZXJlbmNlLWluLWJzdCIsInByb2JsZW0iOnsidGl0bGUiOiJNaW5pbXVtIEFic29sdXRlIERpZmZlcmVuY2UgaW4gQlNUIiwiZnJvbnRlbmRJZCI6IjUzMCIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIxNTA1NTk3OCIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTEyVDAwOjIwOjQ0LjUwOFoiLCJzdGF0cyI6eyJydW50aW1lIjoiMyBtcyIsIm1lbW9yeSI6IjIwLjggTUIiLCJydW50aW1lUGVyY2VudGlsZSI6NjAuNDgsIm1lbW9yeVBlcmNlbnRpbGUiOjQxLjQ3LCJ0b3RhbFRlc3RzIjoxOTAsInRlc3RzUGFzc2VkIjoxOTB9fV19 -->
 
 # 530. Minimum Absolute Difference in BST
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/minimum-absolute-difference-in-bst/submissions/2215055962/) | 5 ms (beats 18.68%) | 20.9 MB (beats 15.81%) | 190/190 | 2026-12-12 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/minimum-absolute-difference-in-bst/submissions/2215055978/) | 3 ms (beats 60.48%) | 20.8 MB (beats 41.47%) | 190/190 | 2026-12-12 |
 
 ## Solution · Python 3
 
