@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoiZmluZC1pZi1wYXRoLWV4aXN0cy1pbi1ncmFwaCIsInByb2JsZW0iOnsidGl0bGUiOiJGaW5kIGlmIFBhdGggRXhpc3RzIGluIEdyYXBoIiwiZnJvbnRlbmRJZCI6IjE5NzEiLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6W119LCJyb3dzIjpbeyJpZCI6IjIyMTk1NjgzMzYiLCJsYW5ndWFnZSI6InB5dGhvbjMiLCJhY2NlcHRlZEF0IjoiMjAyNi0xMi0xOFQwNToxMjoxNC42OTdaIiwic3RhdHMiOnsicnVudGltZSI6IjU0NCBtcyIsIm1lbW9yeSI6IjE5NC45IE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjMyLjQ4LCJtZW1vcnlQZXJjZW50aWxlIjo3LjIzLCJ0b3RhbFRlc3RzIjozNywidGVzdHNQYXNzZWQiOjM3fX1dfQ== -->
+<!-- leetgit:state eyJzbHVnIjoiZmluZC1pZi1wYXRoLWV4aXN0cy1pbi1ncmFwaCIsInByb2JsZW0iOnsidGl0bGUiOiJGaW5kIGlmIFBhdGggRXhpc3RzIGluIEdyYXBoIiwiZnJvbnRlbmRJZCI6IjE5NzEiLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6W119LCJyb3dzIjpbeyJpZCI6IjIyMTk1Njk3MDIiLCJsYW5ndWFnZSI6InB5dGhvbjMiLCJhY2NlcHRlZEF0IjoiMjAyNi0xMi0xOFQwNToxNDoyOC4wMzFaIiwic3RhdHMiOnsicnVudGltZSI6IjU5MSBtcyIsIm1lbW9yeSI6IjE5NC44IE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjI0LjI1LCJtZW1vcnlQZXJjZW50aWxlIjo3LjIzLCJ0b3RhbFRlc3RzIjozNywidGVzdHNQYXNzZWQiOjM3fX1dfQ== -->
 
 # 1971. Find if Path Exists in Graph
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/find-if-path-exists-in-graph/submissions/2219568336/) | 544 ms (beats 32.48%) | 194.9 MB (beats 7.23%) | 37/37 | 2026-12-18 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/find-if-path-exists-in-graph/submissions/2219569702/) | 591 ms (beats 24.25%) | 194.8 MB (beats 7.23%) | 37/37 | 2026-12-18 |
 
 ## Solution · Python 3
 
