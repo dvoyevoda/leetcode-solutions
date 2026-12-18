@@ -7,7 +7,7 @@ class Solution:
             inDegreeMap[edge[1]] += 1
             inDegreeMap[edge[0]] += 0
         
-        for node in inDegreeMap:
+        for node in range(n):
             if inDegreeMap[node] == 0:
                 ans.append(node)
         return ans
