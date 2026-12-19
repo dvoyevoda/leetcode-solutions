@@ -2,7 +2,7 @@ class Solution:
     def calcEquation(self, equations: List[List[str]], values: List[float], queries: List[List[str]]) -> List[float]:
         def answer_query(start, end):
             if start not in graph:
-                return -1
+                return float(-1.0)
 
             seen = {start}
             stack = [(start, 1)]
@@ -17,7 +17,7 @@ class Solution:
                         seen.add(neighbor)
                         stack.append((neighbor, ratio * graph[node][neighbor]))
             
-            return -1.0
+            return float(-1.0)
 
         graph = defaultdict(dict)
         for i in range(len(equations)):
