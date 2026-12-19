@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoidG9wLWstZnJlcXVlbnQtZWxlbWVudHMiLCJwcm9ibGVtIjp7InRpdGxlIjoiVG9wIEsgRnJlcXVlbnQgRWxlbWVudHMiLCJmcm9udGVuZElkIjoiMzQ3IiwiZGlmZmljdWx0eSI6Ik1lZGl1bSIsInRvcGljcyI6W119LCJyb3dzIjpbeyJpZCI6IjIyMDM2NDYyMjUiLCJsYW5ndWFnZSI6InB5dGhvbjMiLCJhY2NlcHRlZEF0IjoiMjAyNi0xMS0yNlQwNTowMzo0OC4xMzBaIiwic3RhdHMiOnsicnVudGltZSI6IjExIG1zIiwibWVtb3J5IjoiMjQuNiBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjoyNC41MSwibWVtb3J5UGVyY2VudGlsZSI6MjIuNzEsInRvdGFsVGVzdHMiOjI2LCJ0ZXN0c1Bhc3NlZCI6MjZ9fV19 -->
+<!-- leetgit:state eyJzbHVnIjoidG9wLWstZnJlcXVlbnQtZWxlbWVudHMiLCJwcm9ibGVtIjp7InRpdGxlIjoiVG9wIEsgRnJlcXVlbnQgRWxlbWVudHMiLCJmcm9udGVuZElkIjoiMzQ3IiwiZGlmZmljdWx0eSI6Ik1lZGl1bSIsInRvcGljcyI6W119LCJyb3dzIjpbeyJpZCI6IjIyMjA3NTE2OTYiLCJsYW5ndWFnZSI6InB5dGhvbjMiLCJhY2NlcHRlZEF0IjoiMjAyNi0xMi0xOVQxODo1Njo1NC44MzVaIiwic3RhdHMiOnsicnVudGltZSI6IjQgbXMiLCJtZW1vcnkiOiIyMi44IE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjc3LjM3LCJtZW1vcnlQZXJjZW50aWxlIjo1Mi42MywidG90YWxUZXN0cyI6MjYsInRlc3RzUGFzc2VkIjoyNn19XX0= -->
 
 # 347. Top K Frequent Elements
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/top-k-frequent-elements/submissions/2203646225/) | 11 ms (beats 24.51%) | 24.6 MB (beats 22.71%) | 26/26 | 2026-11-26 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/top-k-frequent-elements/submissions/2220751696/) | 4 ms (beats 77.37%) | 22.8 MB (beats 52.63%) | 26/26 | 2026-12-19 |
 
 ## Solution · Python 3
 
@@ -21,30 +21,15 @@
 ```python
 class Solution:
     def topKFrequent(self, nums: list[int], k: int) -> list[int]:
-        freq_map = defaultdict(int)
-        ans = []
-
-        for num in nums:
-            freq_map[num] += 1
-
-        freq_buckets = [[] for _ in range(len(nums) + 1)]
-
-        for num in freq_map:
-            freq_buckets[freq_map[num]].append(num)
+        counts = Counter(nums)
+        heap = []
         
-        count = k
-
-        for nums in reversed(freq_buckets):
-            for num in nums:
-                if count > 0:
-                    ans.append(num)
-                    count-=1
-                else:
-                    break
-
-
-        return ans
-
+        for key, val in counts.items():
+            heapq.heappush(heap, (val, key))
+            if len(heap) > k:
+                heapq.heappop(heap)
+        
+        return [pair[1] for pair in heap]
 ```
 <!-- /leetgit:preview -->
 
