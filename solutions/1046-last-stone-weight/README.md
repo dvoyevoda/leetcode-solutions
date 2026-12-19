@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoibGFzdC1zdG9uZS13ZWlnaHQiLCJwcm9ibGVtIjp7InRpdGxlIjoiTGFzdCBTdG9uZSBXZWlnaHQiLCJmcm9udGVuZElkIjoiMTA0NiIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIyMDcyMTQyNiIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTE5VDE4OjAzOjA0LjEwMloiLCJzdGF0cyI6eyJydW50aW1lIjoiMCBtcyIsIm1lbW9yeSI6IjE5LjMgTUIiLCJydW50aW1lUGVyY2VudGlsZSI6MTAwLCJtZW1vcnlQZXJjZW50aWxlIjo0NC4zOSwidG90YWxUZXN0cyI6NzQsInRlc3RzUGFzc2VkIjo3NH19XX0= -->
+<!-- leetgit:state eyJzbHVnIjoibGFzdC1zdG9uZS13ZWlnaHQiLCJwcm9ibGVtIjp7InRpdGxlIjoiTGFzdCBTdG9uZSBXZWlnaHQiLCJmcm9udGVuZElkIjoiMTA0NiIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIyMDcyMjc0MCIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTE5VDE4OjA1OjAzLjUyMloiLCJzdGF0cyI6eyJydW50aW1lIjoiMSBtcyIsIm1lbW9yeSI6IjE5LjMgTUIiLCJydW50aW1lUGVyY2VudGlsZSI6MTYuNzcsIm1lbW9yeVBlcmNlbnRpbGUiOjY5Ljk0LCJ0b3RhbFRlc3RzIjo3NCwidGVzdHNQYXNzZWQiOjc0fX1dfQ== -->
 
 # 1046. Last Stone Weight
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/last-stone-weight/submissions/2220721426/) | 0 ms (beats 100%) | 19.3 MB (beats 44.39%) | 74/74 | 2026-12-19 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/last-stone-weight/submissions/2220722740/) | 1 ms (beats 16.77%) | 19.3 MB (beats 69.94%) | 74/74 | 2026-12-19 |
 
 ## Solution · Python 3
 
@@ -33,7 +33,7 @@ class Solution:
                 new_stone = stone1 - stone2
                 heapq.heappush(stones, new_stone)
         
-        return (abs(stones[0]) if stones else 0)
+        return (-stones[0] if stones else 0)
 ```
 <!-- /leetgit:preview -->
 

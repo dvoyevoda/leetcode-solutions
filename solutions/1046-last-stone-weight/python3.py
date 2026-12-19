@@ -12,4 +12,4 @@ class Solution:
                 new_stone = stone1 - stone2
                 heapq.heappush(stones, new_stone)
         
-        return (abs(stones[0]) if stones else 0)
+        return (-stones[0] if stones else 0)
