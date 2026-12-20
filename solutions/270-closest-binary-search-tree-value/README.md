@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoiY2xvc2VzdC1iaW5hcnktc2VhcmNoLXRyZWUtdmFsdWUiLCJwcm9ibGVtIjp7InRpdGxlIjoiQ2xvc2VzdCBCaW5hcnkgU2VhcmNoIFRyZWUgVmFsdWUiLCJmcm9udGVuZElkIjoiMjcwIiwiZGlmZmljdWx0eSI6IkVhc3kiLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjE1MDY5Mjg4IiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMTJUMDE6MzY6MDAuMDYwWiIsInN0YXRzIjp7InJ1bnRpbWUiOiIwIG1zIiwibWVtb3J5IjoiMjAuOSBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjoxMDAsIm1lbW9yeVBlcmNlbnRpbGUiOjQzLjc2LCJ0b3RhbFRlc3RzIjo2NiwidGVzdHNQYXNzZWQiOjY2fX1dfQ== -->
+<!-- leetgit:state eyJzbHVnIjoiY2xvc2VzdC1iaW5hcnktc2VhcmNoLXRyZWUtdmFsdWUiLCJwcm9ibGVtIjp7InRpdGxlIjoiQ2xvc2VzdCBCaW5hcnkgU2VhcmNoIFRyZWUgVmFsdWUiLCJmcm9udGVuZElkIjoiMjcwIiwiZGlmZmljdWx0eSI6IkVhc3kiLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjE2MzYyOTg5IiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMTNUMTg6MTA6NTcuNzcxWiIsInN0YXRzIjp7InJ1bnRpbWUiOiIwIG1zIiwibWVtb3J5IjoiMjAuNyBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjoxMDAsIm1lbW9yeVBlcmNlbnRpbGUiOjg4LjIsInRvdGFsVGVzdHMiOjY2LCJ0ZXN0c1Bhc3NlZCI6NjZ9fV19 -->
 
 # 270. Closest Binary Search Tree Value
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/closest-binary-search-tree-value/submissions/2215069288/) | 0 ms (beats 100%) | 20.9 MB (beats 43.76%) | 66/66 | 2026-12-12 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/closest-binary-search-tree-value/submissions/2216362989/) | 0 ms (beats 100%) | 20.7 MB (beats 88.2%) | 66/66 | 2026-12-13 |
 
 ## Solution · Python 3
 
