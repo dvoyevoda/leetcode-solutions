@@ -28,3 +28,49 @@
 	<li>All the integers in <code>nums</code> are <strong>unique</strong>.</li>
 	<li><code>nums</code> is sorted in ascending order.</li>
 </ul>
+
+---
+
+<!-- leetgit:generated -->
+<!-- leetgit:state eyJzbHVnIjoiYmluYXJ5LXNlYXJjaCIsInByb2JsZW0iOnsidGl0bGUiOiJCaW5hcnkgU2VhcmNoIiwiZnJvbnRlbmRJZCI6IjcwNCIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIyMTQ2NDIxNiIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTIwVDIyOjQwOjE1LjY0NloiLCJzdGF0cyI6eyJydW50aW1lIjoiMCBtcyIsIm1lbW9yeSI6IjIwLjMgTUIiLCJydW50aW1lUGVyY2VudGlsZSI6MTAwLCJtZW1vcnlQZXJjZW50aWxlIjo4OS4zLCJ0b3RhbFRlc3RzIjo0NywidGVzdHNQYXNzZWQiOjQ3fX1dfQ== -->
+
+# 704. Binary Search
+
+![Easy difficulty](https://img.shields.io/badge/Difficulty-Easy-137B59?labelColor=35383D)
+
+[View on LeetCode](https://leetcode.com/problems/binary-search/)
+
+## Submission results
+
+| Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
+| --- | --- | ---: | ---: | ---: | --- |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/binary-search/submissions/2221464216/) | 0 ms (beats 100%) | 20.3 MB (beats 89.3%) | 47/47 | 2026-12-20 |
+
+## Solution · Python 3
+
+[View source](python3.py)
+
+<!-- leetgit:preview -->
+```python
+class Solution:
+    def search(self, nums: list[int], target: int) -> int:
+        left = 0
+        right = len(nums) - 1
+
+        while left <= right:
+            middle = (left + right) // 2
+
+            if nums[middle] == target:
+                return middle
+            
+            if nums[middle] < target:
+                left = middle + 1
+            
+            if nums[middle] > target:
+                right = middle - 1
+        
+        return -1
+```
+<!-- /leetgit:preview -->
+
+<!-- /leetgit:generated -->
