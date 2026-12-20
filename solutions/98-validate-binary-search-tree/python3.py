@@ -11,13 +11,6 @@ class Solution:
                 return True
             if not (low < root.val < high):
                 return False
-
-            if root.left:
-                if root.left.val >= root.val:
-                    return False
-            if root.right:
-                if root.right.val <= root.val:
-                    return False
             
             left = dfs(root.left, low, root.val)
             right = dfs(root.right, root.val, high)

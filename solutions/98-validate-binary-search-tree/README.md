@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoidmFsaWRhdGUtYmluYXJ5LXNlYXJjaC10cmVlIiwicHJvYmxlbSI6eyJ0aXRsZSI6IlZhbGlkYXRlIEJpbmFyeSBTZWFyY2ggVHJlZSIsImZyb250ZW5kSWQiOiI5OCIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjE1MDYxNjU2IiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMTJUMDA6NTI6NDUuNDA0WiIsInN0YXRzIjp7InJ1bnRpbWUiOiIxIG1zIiwibWVtb3J5IjoiMjEgTUIiLCJydW50aW1lUGVyY2VudGlsZSI6NjUuNzIsIm1lbW9yeVBlcmNlbnRpbGUiOjQ5LjQxLCJ0b3RhbFRlc3RzIjo4NywidGVzdHNQYXNzZWQiOjg3fX1dfQ== -->
+<!-- leetgit:state eyJzbHVnIjoidmFsaWRhdGUtYmluYXJ5LXNlYXJjaC10cmVlIiwicHJvYmxlbSI6eyJ0aXRsZSI6IlZhbGlkYXRlIEJpbmFyeSBTZWFyY2ggVHJlZSIsImZyb250ZW5kSWQiOiI5OCIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjE1MDYxNzMyIiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMTJUMDA6NTM6MTUuNjIyWiIsInN0YXRzIjp7InJ1bnRpbWUiOiIxIG1zIiwibWVtb3J5IjoiMjAuOSBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjo2NS43MiwibWVtb3J5UGVyY2VudGlsZSI6NDkuNDEsInRvdGFsVGVzdHMiOjg3LCJ0ZXN0c1Bhc3NlZCI6ODd9fV19 -->
 
 # 98. Validate Binary Search Tree
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/validate-binary-search-tree/submissions/2215061656/) | 1 ms (beats 65.72%) | 21 MB (beats 49.41%) | 87/87 | 2026-12-12 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/validate-binary-search-tree/submissions/2215061732/) | 1 ms (beats 65.72%) | 20.9 MB (beats 49.41%) | 87/87 | 2026-12-12 |
 
 ## Solution · Python 3
 
@@ -32,13 +32,6 @@ class Solution:
                 return True
             if not (low < root.val < high):
                 return False
-
-            if root.left:
-                if root.left.val >= root.val:
-                    return False
-            if root.right:
-                if root.right.val <= root.val:
-                    return False
             
             left = dfs(root.left, low, root.val)
             right = dfs(root.right, root.val, high)
