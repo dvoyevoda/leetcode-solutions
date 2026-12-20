@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoiaW5zZXJ0LWludG8tYS1iaW5hcnktc2VhcmNoLXRyZWUiLCJwcm9ibGVtIjp7InRpdGxlIjoiSW5zZXJ0IGludG8gYSBCaW5hcnkgU2VhcmNoIFRyZWUiLCJmcm9udGVuZElkIjoiNzAxIiwiZGlmZmljdWx0eSI6Ik1lZGl1bSIsInRvcGljcyI6W119LCJyb3dzIjpbeyJpZCI6IjIyMTUwNjQxMjQiLCJsYW5ndWFnZSI6InB5dGhvbjMiLCJhY2NlcHRlZEF0IjoiMjAyNi0xMi0xMlQwMTowNzoxNC45MTRaIiwic3RhdHMiOnsicnVudGltZSI6IjEgbXMiLCJtZW1vcnkiOiIyMS4xIE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjc5LjAzLCJtZW1vcnlQZXJjZW50aWxlIjo0Ny4wMiwidG90YWxUZXN0cyI6MzYsInRlc3RzUGFzc2VkIjozNn19XX0= -->
+<!-- leetgit:state eyJzbHVnIjoiaW5zZXJ0LWludG8tYS1iaW5hcnktc2VhcmNoLXRyZWUiLCJwcm9ibGVtIjp7InRpdGxlIjoiSW5zZXJ0IGludG8gYSBCaW5hcnkgU2VhcmNoIFRyZWUiLCJmcm9udGVuZElkIjoiNzAxIiwiZGlmZmljdWx0eSI6Ik1lZGl1bSIsInRvcGljcyI6W119LCJyb3dzIjpbeyJpZCI6IjIyMTUwNjQ1ODUiLCJsYW5ndWFnZSI6InB5dGhvbjMiLCJhY2NlcHRlZEF0IjoiMjAyNi0xMi0xMlQwMTowOTo0NC4yNDBaIiwic3RhdHMiOnsicnVudGltZSI6IjIgbXMiLCJtZW1vcnkiOiIyMS4xIE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjQ2LjI3LCJtZW1vcnlQZXJjZW50aWxlIjoxOS4wNiwidG90YWxUZXN0cyI6MzYsInRlc3RzUGFzc2VkIjozNn19XX0= -->
 
 # 701. Insert into a Binary Search Tree
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/insert-into-a-binary-search-tree/submissions/2215064124/) | 1 ms (beats 79.03%) | 21.1 MB (beats 47.02%) | 36/36 | 2026-12-12 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/insert-into-a-binary-search-tree/submissions/2215064585/) | 2 ms (beats 46.27%) | 21.1 MB (beats 19.06%) | 36/36 | 2026-12-12 |
 
 ## Solution · Python 3
 
@@ -29,22 +29,17 @@ class Solution:
     def insertIntoBST(self, root: TreeNode | None, val: int) -> TreeNode | None:
         if not root:
             return TreeNode(val)
-        def dfs(root, val):
-
-            if not root:
-                return
-            if not root.left and val < root.val:
-                root.left = TreeNode(val)
-            if not root.right and val > root.val:
-                root.right = TreeNode(val)
-            
-            if val < root.val:
-                dfs(root.left, val)
-            if val > root.val:
-                dfs(root.right, val)
-
-        dfs(root, val)
+        if not root.left and val < root.val:
+            root.left = TreeNode(val)
+        if not root.right and val > root.val:
+            root.right = TreeNode(val)
+        
+        if val < root.val:
+            self.insertIntoBST(root.left, val)
+        if val > root.val:
+            self.insertIntoBST(root.right, val)
         return root
+
 
 ```
 <!-- /leetgit:preview -->
