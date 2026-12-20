@@ -9,9 +9,13 @@ class Solution:
             prefix_sum.append(nums[i] + prefix_sum[-1])
 
         for query in queries:
-            count = 0
-            for n in prefix_sum:
-                if n <= query:
-                    count += 1
-            ans.append(count)
+            left, right = 0, len(prefix_sum) - 1
+
+            while left <= right:
+                middle = (left + right) // 2
+                if prefix_sum[middle] <= query:
+                    left = middle + 1
+                else:
+                    right = middle - 1
+            ans.append(left)
         return ans
