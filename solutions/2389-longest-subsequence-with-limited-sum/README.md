@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoibG9uZ2VzdC1zdWJzZXF1ZW5jZS13aXRoLWxpbWl0ZWQtc3VtIiwicHJvYmxlbSI6eyJ0aXRsZSI6Ikxvbmdlc3QgU3Vic2VxdWVuY2UgV2l0aCBMaW1pdGVkIFN1bSIsImZyb250ZW5kSWQiOiIyMzg5IiwiZGlmZmljdWx0eSI6IkVhc3kiLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjIxNDczODY5IiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMjBUMjM6NDM6MjEuOTE3WiIsInN0YXRzIjp7InJ1bnRpbWUiOiIxNiBtcyIsIm1lbW9yeSI6IjE5LjQgTUIiLCJydW50aW1lUGVyY2VudGlsZSI6NTcuNiwibWVtb3J5UGVyY2VudGlsZSI6NTQuODQsInRvdGFsVGVzdHMiOjU3LCJ0ZXN0c1Bhc3NlZCI6NTd9fV19 -->
+<!-- leetgit:state eyJzbHVnIjoibG9uZ2VzdC1zdWJzZXF1ZW5jZS13aXRoLWxpbWl0ZWQtc3VtIiwicHJvYmxlbSI6eyJ0aXRsZSI6Ikxvbmdlc3QgU3Vic2VxdWVuY2UgV2l0aCBMaW1pdGVkIFN1bSIsImZyb250ZW5kSWQiOiIyMzg5IiwiZGlmZmljdWx0eSI6IkVhc3kiLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjIxNDc0MjExIiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMjBUMjM6NDU6MjIuMDU0WiIsInN0YXRzIjp7InJ1bnRpbWUiOiIxNyBtcyIsIm1lbW9yeSI6IjE5LjUgTUIiLCJydW50aW1lUGVyY2VudGlsZSI6NTEuMTUsIm1lbW9yeVBlcmNlbnRpbGUiOjI2LjM4LCJ0b3RhbFRlc3RzIjo1NywidGVzdHNQYXNzZWQiOjU3fX1dfQ== -->
 
 # 2389. Longest Subsequence With Limited Sum
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/longest-subsequence-with-limited-sum/submissions/2221473869/) | 16 ms (beats 57.6%) | 19.4 MB (beats 54.84%) | 57/57 | 2026-12-20 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/longest-subsequence-with-limited-sum/submissions/2221474211/) | 17 ms (beats 51.15%) | 19.5 MB (beats 26.38%) | 57/57 | 2026-12-20 |
 
 ## Solution · Python 3
 
