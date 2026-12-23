@@ -1,9 +1,7 @@
 class Solution:
     def subsets(self, nums: list[int]) -> list[list[int]]:
         def backtrack(curr, i):
-            if i > len(nums):
-                return
-        
+
             ans.append(curr.copy())
             for j in range(i, len(nums)):
                 curr.append(nums[j])
