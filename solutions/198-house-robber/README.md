@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoiaG91c2Utcm9iYmVyIiwicHJvYmxlbSI6eyJ0aXRsZSI6IkhvdXNlIFJvYmJlciIsImZyb250ZW5kSWQiOiIxOTgiLCJkaWZmaWN1bHR5IjoiTWVkaXVtIiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIyMzU3ODM3MSIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTIzVDIwOjI2OjI3LjExNVoiLCJzdGF0cyI6eyJydW50aW1lIjoiMCBtcyIsIm1lbW9yeSI6IjE5LjYgTUIiLCJydW50aW1lUGVyY2VudGlsZSI6MTAwLCJtZW1vcnlQZXJjZW50aWxlIjo2LjY3LCJ0b3RhbFRlc3RzIjo3MCwidGVzdHNQYXNzZWQiOjcwfX1dfQ== -->
+<!-- leetgit:state eyJzbHVnIjoiaG91c2Utcm9iYmVyIiwicHJvYmxlbSI6eyJ0aXRsZSI6IkhvdXNlIFJvYmJlciIsImZyb250ZW5kSWQiOiIxOTgiLCJkaWZmaWN1bHR5IjoiTWVkaXVtIiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIyMzU4MDI5NyIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTIzVDIwOjMyOjQ4LjkzMVoiLCJzdGF0cyI6eyJydW50aW1lIjoiMCBtcyIsIm1lbW9yeSI6IjE5LjEgTUIiLCJydW50aW1lUGVyY2VudGlsZSI6MTAwLCJtZW1vcnlQZXJjZW50aWxlIjo1OS41NiwidG90YWxUZXN0cyI6NzAsInRlc3RzUGFzc2VkIjo3MH19XX0= -->
 
 # 198. House Robber
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/house-robber/submissions/2223578371/) | 0 ms (beats 100%) | 19.6 MB (beats 6.67%) | 70/70 | 2026-12-23 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/house-robber/submissions/2223580297/) | 0 ms (beats 100%) | 19.1 MB (beats 59.56%) | 70/70 | 2026-12-23 |
 
 ## Solution · Python 3
 
@@ -21,17 +21,19 @@
 ```python
 class Solution:
     def rob(self, nums: list[int]) -> int:
-        @cache
-        def dp(i):
+        
+        dp = [0] * (len(nums) + 2)
+
+        for i in range(len(nums)):
 
             if i == 0:
-                return nums[0]
+                dp[i] = nums[0]
             if i == 1:
-                return max(nums[0], nums[1])
+                dp[i] = max(nums[0], nums[1])
 
-            return max(dp(i-1), dp(i-2) + nums[i])
+            dp[i] = max(dp[i-1], dp[i-2] + nums[i])
 
-        return dp(len(nums) - 1)
+        return dp[len(nums) - 1]
 ```
 <!-- /leetgit:preview -->
 
