@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoibWluLWNvc3QtY2xpbWJpbmctc3RhaXJzIiwicHJvYmxlbSI6eyJ0aXRsZSI6Ik1pbiBDb3N0IENsaW1iaW5nIFN0YWlycyIsImZyb250ZW5kSWQiOiI3NDYiLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6W119LCJyb3dzIjpbeyJpZCI6IjIyMjM1NjIyNjUiLCJsYW5ndWFnZSI6InB5dGhvbjMiLCJhY2NlcHRlZEF0IjoiMjAyNi0xMi0yM1QxOTozNzoxMC42ODRaIiwic3RhdHMiOnsicnVudGltZSI6IjMgbXMiLCJtZW1vcnkiOiIxOS4yIE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjQyLjk3LCJtZW1vcnlQZXJjZW50aWxlIjo3Mi4xMSwidG90YWxUZXN0cyI6Mjg2LCJ0ZXN0c1Bhc3NlZCI6Mjg2fX1dfQ== -->
+<!-- leetgit:state eyJzbHVnIjoibWluLWNvc3QtY2xpbWJpbmctc3RhaXJzIiwicHJvYmxlbSI6eyJ0aXRsZSI6Ik1pbiBDb3N0IENsaW1iaW5nIFN0YWlycyIsImZyb250ZW5kSWQiOiI3NDYiLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6W119LCJyb3dzIjpbeyJpZCI6IjIyMjQyNTY5MjkiLCJsYW5ndWFnZSI6InB5dGhvbjMiLCJhY2NlcHRlZEF0IjoiMjAyNi0xMi0yNFQyMjozMzo0MS4yOTRaIiwic3RhdHMiOnsicnVudGltZSI6IjExIG1zIiwibWVtb3J5IjoiMjMuMiBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjoxMC40LCJtZW1vcnlQZXJjZW50aWxlIjo2LjUzLCJ0b3RhbFRlc3RzIjoyODYsInRlc3RzUGFzc2VkIjoyODZ9fV19 -->
 
 # 746. Min Cost Climbing Stairs
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/min-cost-climbing-stairs/submissions/2223562265/) | 3 ms (beats 42.97%) | 19.2 MB (beats 72.11%) | 286/286 | 2026-12-23 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/min-cost-climbing-stairs/submissions/2224256929/) | 11 ms (beats 10.4%) | 23.2 MB (beats 6.53%) | 286/286 | 2026-12-24 |
 
 ## Solution · Python 3
 
@@ -22,13 +22,16 @@
 class Solution:
     def minCostClimbingStairs(self, cost: list[int]) -> int:
         n = len(cost)
+        @cache
 
-        dp = [0] * (n + 1)
+        def dp(i):
 
-        for i in range(2, n + 1):
-            dp[i] = min(dp[i - 1] + cost[i - 1], dp[i - 2] + cost[i - 2])
+            if i == n or i == n + 1:
+                return 0
 
-        return dp[n]
+            return min(dp(i+1), dp(i+2)) + cost[i]
+
+        return min(dp(0), dp(1))
 ```
 <!-- /leetgit:preview -->
 

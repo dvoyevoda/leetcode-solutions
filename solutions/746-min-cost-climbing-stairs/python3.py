@@ -1,10 +1,13 @@
 class Solution:
     def minCostClimbingStairs(self, cost: list[int]) -> int:
         n = len(cost)
+        @cache
 
-        dp = [0] * (n + 1)
+        def dp(i):
 
-        for i in range(2, n + 1):
-            dp[i] = min(dp[i - 1] + cost[i - 1], dp[i - 2] + cost[i - 2])
+            if i == n or i == n + 1:
+                return 0
 
-        return dp[n]
+            return min(dp(i+1), dp(i+2)) + cost[i]
+
+        return min(dp(0), dp(1))
