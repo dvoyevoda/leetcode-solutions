@@ -1,12 +1,16 @@
 class Solution:
     def longestCommonSubsequence(self, text1: str, text2: str) -> int:
-        @cache
-        def dp(i, j):
-            if i < 0 or j < 0:
-                return 0
-            if text1[i] == text2[j]:
-                return 1 + dp(i - 1, j - 1)
-            if text1[i] != text2[j]:
-                return max(dp(i - 1, j), dp(i, j - 1))
+
+        m = len(text1) # row
+        n = len(text2) # col
+
+        dp = [[0] * (n + 1) for _ in range(m + 1)]
+
+        for i in range(m - 1, -1, -1): # row text1
+            for j in range(n - 1, -1, -1): # col text2
+                if text1[i] == text2[j]:
+                    dp[i][j] = 1 + dp[i + 1][j + 1]
+                else:
+                    dp[i][j] = max(dp[i + 1][j], dp[i][j + 1])
         
-        return dp(len(text1)-1,len(text2)-1)
+        return dp[0][0]
