@@ -1,18 +1,13 @@
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
-        @cache
+        n = len(prices)
+        
+        hold, sold, cooldown = -float("inf"), 0, 0
 
-        def dp(i, holding):
-            if i >= len(prices):
-                return 0
+        for i in range(n):
 
-            ans = dp(i + 1, holding)
+            hold = max(hold, cooldown - prices[i])
+            cooldown = max(cooldown, sold)      
+            sold = hold + prices[i]
 
-            if holding:
-                ans = max(ans, prices[i] + dp(i + 2, False))
-            else:
-                ans = max(ans, -prices[i] + dp(i + 1, True))
-            
-            return ans
-
-        return dp(0, False)
+        return max(sold, cooldown)
