@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoiaW5zZXJ0LWludGVydmFsIiwicHJvYmxlbSI6eyJ0aXRsZSI6Ikluc2VydCBJbnRlcnZhbCIsImZyb250ZW5kSWQiOiI1NyIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjI2MzI4Nzg2IiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMjhUMDQ6NTI6MTIuNzU3WiIsInN0YXRzIjp7InJ1bnRpbWUiOiIyIG1zIiwibWVtb3J5IjoiMjEuMSBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjoyMy45NSwibWVtb3J5UGVyY2VudGlsZSI6OTAuOTcsInRvdGFsVGVzdHMiOjE1OCwidGVzdHNQYXNzZWQiOjE1OH19XX0= -->
+<!-- leetgit:state eyJzbHVnIjoiaW5zZXJ0LWludGVydmFsIiwicHJvYmxlbSI6eyJ0aXRsZSI6Ikluc2VydCBJbnRlcnZhbCIsImZyb250ZW5kSWQiOiI1NyIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjI2MzMxMjIzIiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMjhUMDQ6NTY6MTQuODQwWiIsInN0YXRzIjp7InJ1bnRpbWUiOiIyIG1zIiwibWVtb3J5IjoiMjEuNCBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjoyMy45NSwibWVtb3J5UGVyY2VudGlsZSI6NDguNzMsInRvdGFsVGVzdHMiOjE1OCwidGVzdHNQYXNzZWQiOjE1OH19XX0= -->
 
 # 57. Insert Interval
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/insert-interval/submissions/2226328786/) | 2 ms (beats 23.95%) | 21.1 MB (beats 90.97%) | 158/158 | 2026-12-28 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/insert-interval/submissions/2226331223/) | 2 ms (beats 23.95%) | 21.4 MB (beats 48.73%) | 158/158 | 2026-12-28 |
 
 ## Solution · Python 3
 
