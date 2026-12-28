@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoiaW1wbGVtZW50LXRyaWUtcHJlZml4LXRyZWUiLCJwcm9ibGVtIjp7InRpdGxlIjoiSW1wbGVtZW50IFRyaWUgKFByZWZpeCBUcmVlKSIsImZyb250ZW5kSWQiOiIyMDgiLCJkaWZmaWN1bHR5IjoiTWVkaXVtIiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIyNjI1NjczMSIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTI4VDAxOjMzOjA2LjYwOVoiLCJzdGF0cyI6eyJydW50aW1lIjoiNTMgbXMiLCJtZW1vcnkiOiIzNC41IE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjY1LjIsIm1lbW9yeVBlcmNlbnRpbGUiOjIxLjc0LCJ0b3RhbFRlc3RzIjoxNywidGVzdHNQYXNzZWQiOjE3fX1dfQ== -->
+<!-- leetgit:state eyJzbHVnIjoiaW1wbGVtZW50LXRyaWUtcHJlZml4LXRyZWUiLCJwcm9ibGVtIjp7InRpdGxlIjoiSW1wbGVtZW50IFRyaWUgKFByZWZpeCBUcmVlKSIsImZyb250ZW5kSWQiOiIyMDgiLCJkaWZmaWN1bHR5IjoiTWVkaXVtIiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIyNjI1NjgzOCIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTI4VDAxOjMzOjM1Ljc5NFoiLCJzdGF0cyI6eyJydW50aW1lIjoiNTIgbXMiLCJtZW1vcnkiOiIzNC42IE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjY4LjUyLCJtZW1vcnlQZXJjZW50aWxlIjoyMS43NCwidG90YWxUZXN0cyI6MTcsInRlc3RzUGFzc2VkIjoxN319XX0= -->
 
 # 208. Implement Trie (Prefix Tree)
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/implement-trie-prefix-tree/submissions/2226256731/) | 53 ms (beats 65.2%) | 34.5 MB (beats 21.74%) | 17/17 | 2026-12-28 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/implement-trie-prefix-tree/submissions/2226256838/) | 52 ms (beats 68.52%) | 34.6 MB (beats 21.74%) | 17/17 | 2026-12-28 |
 
 ## Solution · Python 3
 
@@ -32,7 +32,7 @@ class Trie:
 
     def insert(self, word: str) -> None:
         node = self.root   
-        for i, c in enumerate(word):           
+        for c in (word):           
             if c not in node.children:
                node.children[c] = TrieNode()
             node = node.children[c]   

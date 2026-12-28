@@ -11,7 +11,7 @@ class Trie:
 
     def insert(self, word: str) -> None:
         node = self.root   
-        for i, c in enumerate(word):           
+        for c in (word):           
             if c not in node.children:
                node.children[c] = TrieNode()
             node = node.children[c]   
