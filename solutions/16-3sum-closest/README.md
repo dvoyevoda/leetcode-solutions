@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoiM3N1bS1jbG9zZXN0IiwicHJvYmxlbSI6eyJ0aXRsZSI6IjNTdW0gQ2xvc2VzdCIsImZyb250ZW5kSWQiOiIxNiIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjI3NzcyMTk4IiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMzBUMDE6MDU6MzMuOTU5WiIsInN0YXRzIjp7InJ1bnRpbWUiOiI0NTAgbXMiLCJtZW1vcnkiOiIxOS4zIE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjExLjI5LCJtZW1vcnlQZXJjZW50aWxlIjozOC4yOCwidG90YWxUZXN0cyI6MTEwLCJ0ZXN0c1Bhc3NlZCI6MTEwfX1dfQ== -->
+<!-- leetgit:state eyJzbHVnIjoiM3N1bS1jbG9zZXN0IiwicHJvYmxlbSI6eyJ0aXRsZSI6IjNTdW0gQ2xvc2VzdCIsImZyb250ZW5kSWQiOiIxNiIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjI3NzcyMjI5IiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMzBUMDE6MDU6NDEuMDc4WiIsInN0YXRzIjp7InJ1bnRpbWUiOiIzOTkgbXMiLCJtZW1vcnkiOiIxOS4xIE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjI5LjcyLCJtZW1vcnlQZXJjZW50aWxlIjo2OC40OCwidG90YWxUZXN0cyI6MTEwLCJ0ZXN0c1Bhc3NlZCI6MTEwfX1dfQ== -->
 
 # 16. 3Sum Closest
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/3sum-closest/submissions/2227772198/) | 450 ms (beats 11.29%) | 19.3 MB (beats 38.28%) | 110/110 | 2026-12-30 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/3sum-closest/submissions/2227772229/) | 399 ms (beats 29.72%) | 19.1 MB (beats 68.48%) | 110/110 | 2026-12-30 |
 
 ## Solution · Python 3
 
@@ -42,7 +42,6 @@ class Solution:
                     left += 1
                     right -= 1
 
-                
                 if abs(curr - target) < abs(ans - target):
                     ans = curr
 

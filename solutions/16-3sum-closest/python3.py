@@ -21,7 +21,6 @@ class Solution:
                     left += 1
                     right -= 1
 
-                
                 if abs(curr - target) < abs(ans - target):
                     ans = curr
 
