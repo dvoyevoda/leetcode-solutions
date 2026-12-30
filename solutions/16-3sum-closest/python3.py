@@ -21,8 +21,6 @@ class Solution:
                     left += 1
                     right -= 1
 
-                    while left < right and nums[left] == nums[left - 1]:
-                        left += 1
                 
                 if abs(curr - target) < abs(ans - target):
                     ans = curr
