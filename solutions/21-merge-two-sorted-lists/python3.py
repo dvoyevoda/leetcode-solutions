@@ -41,11 +41,6 @@ class Solution:
                     list1 = list1.next
                     newList = newList.next
 
-                    newList.next = list2
-                    list2 = list2.next
-                    newList = newList.next
-
-
 
             elif list1:
                 newList.next = list1
