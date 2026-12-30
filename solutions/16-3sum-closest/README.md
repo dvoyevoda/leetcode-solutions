@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoiM3N1bS1jbG9zZXN0IiwicHJvYmxlbSI6eyJ0aXRsZSI6IjNTdW0gQ2xvc2VzdCIsImZyb250ZW5kSWQiOiIxNiIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjI3NzcyMjI5IiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMzBUMDE6MDU6NDEuMDc4WiIsInN0YXRzIjp7InJ1bnRpbWUiOiIzOTkgbXMiLCJtZW1vcnkiOiIxOS4xIE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjI5LjcyLCJtZW1vcnlQZXJjZW50aWxlIjo2OC40OCwidG90YWxUZXN0cyI6MTEwLCJ0ZXN0c1Bhc3NlZCI6MTEwfX1dfQ== -->
+<!-- leetgit:state eyJzbHVnIjoiM3N1bS1jbG9zZXN0IiwicHJvYmxlbSI6eyJ0aXRsZSI6IjNTdW0gQ2xvc2VzdCIsImZyb250ZW5kSWQiOiIxNiIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjI3NzcyNTAzIiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMzBUMDE6MDc6MDEuMzE5WiIsInN0YXRzIjp7InJ1bnRpbWUiOiI0NTIgbXMiLCJtZW1vcnkiOiIxOS40IE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjExLjEsIm1lbW9yeVBlcmNlbnRpbGUiOjEzLjI4LCJ0b3RhbFRlc3RzIjoxMTAsInRlc3RzUGFzc2VkIjoxMTB9fV19 -->
 
 # 16. 3Sum Closest
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/3sum-closest/submissions/2227772229/) | 399 ms (beats 29.72%) | 19.1 MB (beats 68.48%) | 110/110 | 2026-12-30 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/3sum-closest/submissions/2227772503/) | 452 ms (beats 11.1%) | 19.4 MB (beats 13.28%) | 110/110 | 2026-12-30 |
 
 ## Solution · Python 3
 
@@ -26,9 +26,7 @@ class Solution:
         n = len(nums)
 
         for i in range(n):
-            
-            if i > 0 and nums[i] == nums[i - 1]:
-                continue
+
             left, right = i + 1, n - 1
 
             while left < right:
