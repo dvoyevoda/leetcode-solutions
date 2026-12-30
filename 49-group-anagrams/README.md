@@ -41,3 +41,49 @@
 	<li><code>0 &lt;= strs[i].length &lt;= 100</code></li>
 	<li><code>strs[i]</code> consists of lowercase English letters.</li>
 </ul>
+
+---
+
+<!-- leetgit:generated -->
+<!-- leetgit:state eyJzbHVnIjoiZ3JvdXAtYW5hZ3JhbXMiLCJwcm9ibGVtIjp7InRpdGxlIjoiR3JvdXAgQW5hZ3JhbXMiLCJmcm9udGVuZElkIjoiNDkiLCJkaWZmaWN1bHR5IjoiTWVkaXVtIiwidG9waWNzIjpbXX0sInJvd3MiOlt7ImlkIjoiMjIyNzgwMjY4NSIsImxhbmd1YWdlIjoicHl0aG9uMyIsImFjY2VwdGVkQXQiOiIyMDI2LTEyLTMwVDAzOjAxOjQwLjA5N1oiLCJzdGF0cyI6eyJydW50aW1lIjoiMTQgbXMiLCJtZW1vcnkiOiIyMi44IE1CIiwicnVudGltZVBlcmNlbnRpbGUiOjQ4LjEzLCJtZW1vcnlQZXJjZW50aWxlIjozNC4xNCwidG90YWxUZXN0cyI6MTMwLCJ0ZXN0c1Bhc3NlZCI6MTMwfX1dfQ== -->
+
+# 49. Group Anagrams
+
+![Medium difficulty](https://img.shields.io/badge/Difficulty-Medium-A65E00?labelColor=35383D)
+
+[View on LeetCode](https://leetcode.com/problems/group-anagrams/)
+
+## Submission results
+
+| Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
+| --- | --- | ---: | ---: | ---: | --- |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/group-anagrams/submissions/2227802685/) | 14 ms (beats 48.13%) | 22.8 MB (beats 34.14%) | 130/130 | 2026-12-30 |
+
+## Solution · Python 3
+
+[View source](python3.py)
+
+<!-- leetgit:preview -->
+```python
+class Solution:
+    def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
+        groups = defaultdict(list)
+
+        for word in strs:
+            sorted_word = "".join(sorted(word))
+
+            groups[sorted_word].append(word)
+
+        ans = []
+
+        for words in groups.values():
+            group = []
+            for word in words:
+                group.append(word)
+            ans.append(group)
+
+        return ans
+```
+<!-- /leetgit:preview -->
+
+<!-- /leetgit:generated -->
