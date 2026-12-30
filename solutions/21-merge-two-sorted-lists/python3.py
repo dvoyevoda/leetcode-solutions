@@ -26,7 +26,6 @@ class Solution:
                 newList.next = list2
                 list2 = list2.next
             newList = newList.next
-
        
         newList.next = list1 if list1 else list2
 
