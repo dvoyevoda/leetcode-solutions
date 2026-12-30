@@ -30,11 +30,10 @@ class Solution:
             if list1.val < list2.val:
                 newList.next = list1
                 list1 = list1.next
-                newList = newList.next
             else:
                 newList.next = list2
                 list2 = list2.next
-                newList = newList.next
+            newList = newList.next
 
         if newList:
             newList.next = list1 if list1 else list2

@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoibWVyZ2UtdHdvLXNvcnRlZC1saXN0cyIsInByb2JsZW0iOnsidGl0bGUiOiJNZXJnZSBUd28gU29ydGVkIExpc3RzIiwiZnJvbnRlbmRJZCI6IjIxIiwiZGlmZmljdWx0eSI6IkVhc3kiLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjI4MzI4OTgyIiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMzBUMTY6NTY6MzUuNTQ3WiIsInN0YXRzIjp7InJ1bnRpbWUiOiIwIG1zIiwibWVtb3J5IjoiMTkuNiBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjoxMDAsIm1lbW9yeVBlcmNlbnRpbGUiOjYuOTksInRvdGFsVGVzdHMiOjIwOCwidGVzdHNQYXNzZWQiOjIwOH19XX0= -->
+<!-- leetgit:state eyJzbHVnIjoibWVyZ2UtdHdvLXNvcnRlZC1saXN0cyIsInByb2JsZW0iOnsidGl0bGUiOiJNZXJnZSBUd28gU29ydGVkIExpc3RzIiwiZnJvbnRlbmRJZCI6IjIxIiwiZGlmZmljdWx0eSI6IkVhc3kiLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjI4MzI5MjQwIiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMzBUMTY6NTY6NTYuNTAxWiIsInN0YXRzIjp7InJ1bnRpbWUiOiIwIG1zIiwibWVtb3J5IjoiMTkuMiBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjoxMDAsIm1lbW9yeVBlcmNlbnRpbGUiOjMxLjgsInRvdGFsVGVzdHMiOjIwOCwidGVzdHNQYXNzZWQiOjIwOH19XX0= -->
 
 # 21. Merge Two Sorted Lists
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/merge-two-sorted-lists/submissions/2228328982/) | 0 ms (beats 100%) | 19.6 MB (beats 6.99%) | 208/208 | 2026-12-30 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/merge-two-sorted-lists/submissions/2228329240/) | 0 ms (beats 100%) | 19.2 MB (beats 31.8%) | 208/208 | 2026-12-30 |
 
 ## Solution · Python 3
 
@@ -51,11 +51,10 @@ class Solution:
             if list1.val < list2.val:
                 newList.next = list1
                 list1 = list1.next
-                newList = newList.next
             else:
                 newList.next = list2
                 list2 = list2.next
-                newList = newList.next
+            newList = newList.next
 
         if newList:
             newList.next = list1 if list1 else list2
