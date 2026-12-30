@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoibWVyZ2UtdHdvLXNvcnRlZC1saXN0cyIsInByb2JsZW0iOnsidGl0bGUiOiJNZXJnZSBUd28gU29ydGVkIExpc3RzIiwiZnJvbnRlbmRJZCI6IjIxIiwiZGlmZmljdWx0eSI6IkVhc3kiLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjI4MzI5MjQwIiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMzBUMTY6NTY6NTYuNTAxWiIsInN0YXRzIjp7InJ1bnRpbWUiOiIwIG1zIiwibWVtb3J5IjoiMTkuMiBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjoxMDAsIm1lbW9yeVBlcmNlbnRpbGUiOjMxLjgsInRvdGFsVGVzdHMiOjIwOCwidGVzdHNQYXNzZWQiOjIwOH19XX0= -->
+<!-- leetgit:state eyJzbHVnIjoibWVyZ2UtdHdvLXNvcnRlZC1saXN0cyIsInByb2JsZW0iOnsidGl0bGUiOiJNZXJnZSBUd28gU29ydGVkIExpc3RzIiwiZnJvbnRlbmRJZCI6IjIxIiwiZGlmZmljdWx0eSI6IkVhc3kiLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjI4MzMwMjcwIiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMzBUMTY6NTg6MDkuNDg5WiIsInN0YXRzIjp7InJ1bnRpbWUiOiIxIG1zIiwibWVtb3J5IjoiMTkuMyBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjoyOS4wMSwibWVtb3J5UGVyY2VudGlsZSI6MzEuOCwidG90YWxUZXN0cyI6MjA4LCJ0ZXN0c1Bhc3NlZCI6MjA4fX1dfQ== -->
 
 # 21. Merge Two Sorted Lists
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/merge-two-sorted-lists/submissions/2228329240/) | 0 ms (beats 100%) | 19.2 MB (beats 31.8%) | 208/208 | 2026-12-30 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/merge-two-sorted-lists/submissions/2228330270/) | 1 ms (beats 29.01%) | 19.3 MB (beats 31.8%) | 208/208 | 2026-12-30 |
 
 ## Solution · Python 3
 
@@ -28,21 +28,13 @@ class Solution:
     def mergeTwoLists(self, list1: ListNode | None, list2: ListNode | None) -> ListNode | None:
         
         # find start point
-        if list1 and list2:
-            if list1.val < list2.val:
-                newList = list1  
-                list1 = list1.next
-            else:
-                newList = list2
-                list2 = list2.next
-        elif list1:
-            newList = list1
-            list1 = list1.next
-        elif list2:
-            newList = list2
-            list2 = list2.next
+        if not list1 or not list2:
+            return list1 or list2
+
+        if list1.val < list2.val:
+            newList, list1 = list1, list1.next
         else:
-            newList = list1
+            newList, list2 = list2, list2.next
 
         ans = newList
 

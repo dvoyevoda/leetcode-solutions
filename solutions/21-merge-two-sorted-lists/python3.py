@@ -7,21 +7,13 @@ class Solution:
     def mergeTwoLists(self, list1: ListNode | None, list2: ListNode | None) -> ListNode | None:
         
         # find start point
-        if list1 and list2:
-            if list1.val < list2.val:
-                newList = list1  
-                list1 = list1.next
-            else:
-                newList = list2
-                list2 = list2.next
-        elif list1:
-            newList = list1
-            list1 = list1.next
-        elif list2:
-            newList = list2
-            list2 = list2.next
+        if not list1 or not list2:
+            return list1 or list2
+
+        if list1.val < list2.val:
+            newList, list1 = list1, list1.next
         else:
-            newList = list1
+            newList, list2 = list2, list2.next
 
         ans = newList
 
