@@ -27,7 +27,7 @@ class Solution:
                 list2 = list2.next
             newList = newList.next
 
-        if newList:
-            newList.next = list1 if list1 else list2
+       
+        newList.next = list1 if list1 else list2
 
         return ans
