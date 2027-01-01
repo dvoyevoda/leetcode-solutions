@@ -1,5 +1,5 @@
 <!-- leetgit:generated -->
-<!-- leetgit:state eyJzbHVnIjoidmFsaWRhdGUtYmluYXJ5LXNlYXJjaC10cmVlIiwicHJvYmxlbSI6eyJ0aXRsZSI6IlZhbGlkYXRlIEJpbmFyeSBTZWFyY2ggVHJlZSIsImZyb250ZW5kSWQiOiI5OCIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjE1MDYxNzMyIiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjYtMTItMTJUMDA6NTM6MTUuNjIyWiIsInN0YXRzIjp7InJ1bnRpbWUiOiIxIG1zIiwibWVtb3J5IjoiMjAuOSBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjo2NS43MiwibWVtb3J5UGVyY2VudGlsZSI6NDkuNDEsInRvdGFsVGVzdHMiOjg3LCJ0ZXN0c1Bhc3NlZCI6ODd9fV19 -->
+<!-- leetgit:state eyJzbHVnIjoidmFsaWRhdGUtYmluYXJ5LXNlYXJjaC10cmVlIiwicHJvYmxlbSI6eyJ0aXRsZSI6IlZhbGlkYXRlIEJpbmFyeSBTZWFyY2ggVHJlZSIsImZyb250ZW5kSWQiOiI5OCIsImRpZmZpY3VsdHkiOiJNZWRpdW0iLCJ0b3BpY3MiOltdfSwicm93cyI6W3siaWQiOiIyMjI5Nzg0MjkzIiwibGFuZ3VhZ2UiOiJweXRob24zIiwiYWNjZXB0ZWRBdCI6IjIwMjctMDEtMDFUMjA6MTk6NDUuNzgxWiIsInN0YXRzIjp7InJ1bnRpbWUiOiIxIG1zIiwibWVtb3J5IjoiMjEuMyBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjo2Ni4xNywibWVtb3J5UGVyY2VudGlsZSI6NS4xOSwidG90YWxUZXN0cyI6ODcsInRlc3RzUGFzc2VkIjo4N319XX0= -->
 
 # 98. Validate Binary Search Tree
 
@@ -11,7 +11,7 @@
 
 | Language | Verdict | Runtime | Memory | Tests passed | Date (UTC) |
 | --- | --- | ---: | ---: | ---: | --- |
-| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/validate-binary-search-tree/submissions/2215061732/) | 1 ms (beats 65.72%) | 20.9 MB (beats 49.41%) | 87/87 | 2026-12-12 |
+| [Python 3](python3.py) | [Accepted](https://leetcode.com/problems/validate-binary-search-tree/submissions/2229784293/) | 1 ms (beats 66.17%) | 21.3 MB (beats 5.19%) | 87/87 | 2027-01-01 |
 
 ## Solution · Python 3
 
@@ -27,16 +27,17 @@
 #         self.right = right
 class Solution:
     def isValidBST(self, root: TreeNode | None) -> bool:
-        def dfs(root, low, high):
-            if not root:
+        def dfs(node, low, high):
+            if not node:
                 return True
-            if not (low < root.val < high):
+            if node.val <= low or node.val >= high:
                 return False
-            
-            left = dfs(root.left, low, root.val)
-            right = dfs(root.right, root.val, high)
+
+            left = dfs(node.left, low, node.val)
+            right = dfs(node.right, node.val, high)
 
             return left and right
+
         return dfs(root, -inf, inf)
 ```
 <!-- /leetgit:preview -->
